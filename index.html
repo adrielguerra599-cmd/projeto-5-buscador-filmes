@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador de Filmes & Séries</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__content">
+      <div class="brand">
+        <div class="brand__dot"></div>
+        <div>
+          <h1>Buscador</h1>
+          <p>Filmes & Séries (API real)</p>
+        </div>
+      </div>
+
+      <div class="search">
+        <input
+          type="text"
+          id="search"
+          placeholder="Buscar (ex: batman, dark, breaking bad...)"
+          autocomplete="off"
+        />
+        <button id="clearBtn" type="button" title="Limpar busca">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="favorites" id="favorites">
+    <div class="sectionTitle">
+      <h2>Favoritos</h2>
+      <span id="favCount" class="badge">0</span>
+    </div>
+
+    <div id="favoritesList" class="favorites__list"></div>
+
+    <p id="favoritesEmpty" class="muted">
+      Nenhum favorito ainda. Clique no ❤ em algum card para salvar.
+    </p>
+  </section>
+
+  <main class="main">
+    <div class="sectionTitle">
+      <h2 id="resultsTitle">Populares</h2>
+      <span id="resultsCount" class="badge">0</span>
+    </div>
+
+    <p id="status" class="status">Carregando...</p>
+
+    <div id="movies" class="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Feito por <strong>Adriel Guerra</strong> • Front-end • 2026
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
